@@ -9,54 +9,64 @@
 <x-dc>
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Lora:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Dancing+Script:wght@700&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#F5F1E8}
+body{margin:0;background:#0E1B3D}
 a{color:#2B3A8C}a:hover{color:#1B1F3B}
 button{font-family:inherit;cursor:pointer}
-button:focus-visible,a:focus-visible{outline:2px solid #2B3A8C;outline-offset:2px}
+button:focus-visible,a:focus-visible{outline:2px solid #E9C98F;outline-offset:2px}
 </style>
 </helmet>
-<div style="min-height: 100vh; background: #F5F1E8; color: #1B1F3B; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 15px; line-height: 1.55">
+<div style="min-height: 100vh; position: relative; overflow: hidden; background: #0E1B3D; color: #F5EDE0; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 15px; line-height: 1.55">
+
+<!-- Night sky decor -->
+<svg aria-hidden="true" width="760" height="200" viewBox="0 0 760 200" style="position: absolute; top: 0; right: 0; pointer-events: none; opacity: 0.8"><path d="M120 110 C260 30 420 120 560 40 S720 0 760 10 L760 0 L180 0 C150 40 130 80 120 110Z" fill="#2C4F8F" opacity="0.55"></path><path d="M200 120 C330 60 470 130 600 60 S730 20 760 30" fill="none" stroke="#5B86C9" stroke-width="14" opacity="0.5"></path><circle cx="752" cy="6" r="34" fill="#3D6AB3"></circle><ellipse cx="740" cy="14" rx="64" ry="16" fill="none" stroke="#F5EDE0" stroke-width="3" transform="rotate(-14 740 14)" opacity="0.85"></ellipse><path d="M520 40l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#F5EDE0"></path><circle cx="380" cy="30" r="1.6" fill="#E9C98F"></circle><circle cx="300" cy="60" r="1.2" fill="#F5EDE0"></circle><circle cx="620" cy="140" r="1.4" fill="#F5EDE0"></circle></svg>
+<svg aria-hidden="true" width="620" height="160" viewBox="0 0 620 160" style="position: absolute; bottom: 0; left: 0; pointer-events: none"><path d="M0 40 C120 20 240 120 420 110 S600 150 620 160 L0 160Z" fill="#2C4F8F" opacity="0.5"></path><path d="M0 80 C150 60 260 150 460 150" fill="none" stroke="#5B86C9" stroke-width="10" opacity="0.45"></path><circle cx="200" cy="70" r="1.5" fill="#F5EDE0"></circle><circle cx="260" cy="100" r="1.2" fill="#E9C98F"></circle><path d="M320 60l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z" fill="#F5EDE0"></path></svg>
 
 <!-- Top bar -->
-<header style="background: #141833; color: #F5F1E8">
-<div style="max-width: 1120px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<div style="display: flex; align-items: center; gap: 10px">
-<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="8" cy="14" r="4" fill="none" stroke="#E8C46A" stroke-width="2"></circle><circle cx="20" cy="14" r="4" fill="none" stroke="#E8C46A" stroke-width="2"></circle><path d="M12 14h4" stroke="#E8C46A" stroke-width="2"></path></svg>
-<span style="font-family: 'Lora', serif; font-size: 24px; font-weight: 600; letter-spacing: 0.5px">Nối</span>
-<span style="font-size: 11px; letter-spacing: 2px; color: #B9BEDA; margin-left: 4px">CONNECTING SOULS</span>
+<header style="position: relative">
+<div style="max-width: 1120px; margin: 0 auto; padding: 24px 24px 8px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<div style="display: flex; align-items: center; gap: 18px">
+<div style="display: flex; align-items: flex-end; gap: 4px">
+<span style="font-family: 'Dancing Script', cursive; font-size: 54px; font-weight: 700; line-height: 1; color: #F5EDE0">Nối</span>
+<svg width="26" height="30" viewBox="0 0 24 28" fill="none" stroke="#E9C98F" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true" style="margin-bottom: 10px"><path d="M12 2l6 9-6 15-6-15z"></path><path d="M12 11v6"></path><circle cx="12" cy="11" r="1.4"></circle></svg>
 </div>
-<nav aria-label="Điều hướng chính" style="display: flex; flex-wrap: wrap; gap: 4px; font-size: 14px">
-<a href="#" style="color: #B9BEDA; text-decoration: none; padding: 10px 14px; border-radius: 8px">Khám phá</a>
-<a href="#" style="color: #B9BEDA; text-decoration: none; padding: 10px 14px; border-radius: 8px">Kết nối</a>
-<a href="#" style="color: #B9BEDA; text-decoration: none; padding: 10px 14px; border-radius: 8px">Câu hỏi</a>
-<a href="#" aria-current="page" style="color: #141833; background: #F5F1E8; text-decoration: none; padding: 10px 14px; border-radius: 8px; font-weight: 600">Hồ sơ</a>
+<div style="width: 1px; height: 46px; background: #3A5785"></div>
+<div style="font-size: 14px; line-height: 1.35; color: #DCE3F2">Connecting<br>souls</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px">
+<nav aria-label="Điều hướng chính" style="display: flex; gap: 4px; background: #1B325C; border: 1px solid #3A5785; border-radius: 18px; padding: 6px 8px">
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 72px; padding: 6px 8px; color: #DCE3F2; text-decoration: none; font-size: 13px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M15.5 8.5l-2 5-5 2 2-5z"></path></svg>Khám phá</a>
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 72px; padding: 6px 8px; color: #DCE3F2; text-decoration: none; font-size: 13px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"></path></svg>Viết</a>
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 72px; padding: 6px 8px; color: #DCE3F2; text-decoration: none; font-size: 13px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"></path></svg>Kết nối</a>
+<a href="#" aria-current="page" style="display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 72px; padding: 6px 8px 4px; color: #E9C98F; text-decoration: none; font-size: 13px; font-weight: 600; border-bottom: 3px solid #E9C98F; border-radius: 2px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>Hồ sơ</a>
 </nav>
+<a href="#" style="display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; background: #9C5552; color: #FBF3E8; border-radius: 999px; text-decoration: none; font-family: 'Lora', serif; font-size: 17px; box-shadow: 0 6px 18px rgba(4,10,30,0.4)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"></path></svg>Viết bài mới</a>
+</div>
 </div>
 </header>
 
 <!-- View switch -->
-<div style="max-width: 1120px; margin: 0 auto; padding: 20px 24px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
-<div role="group" aria-label="Chế độ xem" style="display: inline-flex; background: #E9E3D5; border-radius: 999px; padding: 4px; gap: 4px">
+<div style="position: relative; max-width: 1120px; margin: 0 auto; padding: 20px 24px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<div role="group" aria-label="Chế độ xem" style="display: inline-flex; background: #1B325C; border: 1px solid #3A5785; border-radius: 999px; padding: 4px; gap: 4px">
 <button onClick="{{ setOwner }}" aria-pressed="{{ isOwner }}" style="{{ ownerBtnStyle }}">Hồ sơ của tôi</button>
 <button onClick="{{ setPreview }}" aria-pressed="{{ isPreview }}" style="{{ previewBtnStyle }}">Xem trước tài khoản</button>
 </div>
 <sc-if value="{{ isPreview }}" hint-placeholder-val="{{ false }}">
-<p style="margin: 0; font-size: 13px; color: #4A4F6A; display: flex; align-items: center; gap: 8px">
-<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4A4F6A" stroke-width="2" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+<p style="margin: 0; font-size: 13px; color: #C3CEE6; display: flex; align-items: center; gap: 8px">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E9C98F" stroke-width="2" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg>
 Người khác thấy bạn gói gọn trong một thẻ câu hỏi đại diện.</p>
 </sc-if>
 <sc-if value="{{ isOwner }}" hint-placeholder-val="{{ true }}">
-<p style="margin: 0; font-size: 13px; color: #4A4F6A">Ở càng lâu, hồ sơ càng sâu. Trả lời câu hỏi để lên cấp.</p>
+<p style="margin: 0; font-size: 13px; color: #C3CEE6">Ở càng lâu, hồ sơ càng sâu. Trả lời câu hỏi để lên cấp.</p>
 </sc-if>
 </div>
 
-<main style="max-width: 1120px; margin: 0 auto; padding: 16px 24px 64px; display: flex; flex-direction: column; gap: 24px">
+<main style="position: relative; max-width: 1120px; margin: 0 auto; padding: 16px 24px 64px; display: flex; flex-direction: column; gap: 24px">
 
 <sc-if value="{{ isOwner }}" hint-placeholder-val="{{ true }}">
 <!-- Avatar + ID -->
-<section aria-label="Thông tin tài khoản" style="background: #FFFDF8; border: 1px solid #E2DACA; border-radius: 20px; padding: 28px; display: flex; flex-wrap: wrap; gap: 28px; align-items: center">
+<section aria-label="Thông tin tài khoản" style="background: #F5EDE0; color: #14234A; border: none; border-radius: 22px; box-shadow: 0 14px 36px rgba(4,10,30,0.35); padding: 28px; display: flex; flex-wrap: wrap; gap: 28px; align-items: center">
 <svg width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Avatar chòm sao của Mây Chiều" style="flex: none">
 <circle cx="60" cy="60" r="58" fill="#141833"></circle>
 <circle cx="60" cy="60" r="58" fill="none" stroke="#E8C46A" stroke-width="3" stroke-dasharray="262 365" transform="rotate(-90 60 60)"></circle>
@@ -77,20 +87,20 @@ Người khác thấy bạn gói gọn trong một thẻ câu hỏi đại diệ
 </div>
 <div style="max-width: 420px">
 <div style="display: flex; justify-content: space-between; font-size: 12px; color: #4A4F6A"><span>Tiến độ lên Cấp 5</span><span>720 / 1000 ánh sao</span></div>
-<div style="height: 8px; background: #E9E3D5; border-radius: 999px; overflow: hidden; margin-top: 4px"><div style="width: 72%; height: 100%; background: #C8962E"></div></div>
+<div style="height: 8px; background: #E0D2BA; border-radius: 999px; overflow: hidden; margin-top: 4px"><div style="width: 72%; height: 100%; background: #9C5552"></div></div>
 </div>
 </div>
 <div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 10px">
 <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; text-align: center">
-<div style="background: #F5F1E8; border-radius: 12px; padding: 10px 4px"><div style="font-size: 22px; font-weight: 700">18</div><div style="font-size: 12px; color: #4A4F6A">câu trả lời</div></div>
-<div style="background: #F5F1E8; border-radius: 12px; padding: 10px 4px"><div style="font-size: 22px; font-weight: 700">3</div><div style="font-size: 12px; color: #4A4F6A">bài viết</div></div>
-<div style="background: #F5F1E8; border-radius: 12px; padding: 10px 4px"><div style="font-size: 22px; font-weight: 700">7</div><div style="font-size: 12px; color: #4A4F6A">thành tích</div></div>
+<div style="background: #EADFCB; border-radius: 14px; padding: 10px 4px"><div style="font-size: 22px; font-weight: 700">18</div><div style="font-size: 12px; color: #4A4F6A">câu trả lời</div></div>
+<div style="background: #EADFCB; border-radius: 14px; padding: 10px 4px"><div style="font-size: 22px; font-weight: 700">3</div><div style="font-size: 12px; color: #4A4F6A">bài viết</div></div>
+<div style="background: #EADFCB; border-radius: 14px; padding: 10px 4px"><div style="font-size: 22px; font-weight: 700">7</div><div style="font-size: 12px; color: #4A4F6A">thành tích</div></div>
 </div>
 <sc-if value="{{ isOwner }}" hint-placeholder-val="{{ true }}">
 <button style="min-height: 44px; border: 1px solid #1B1F3B; background: transparent; color: #1B1F3B; border-radius: 12px; font-size: 14px; font-weight: 600">Chỉnh sửa hồ sơ</button>
 </sc-if>
 <sc-if value="{{ isPreview }}" hint-placeholder-val="{{ false }}">
-<button style="min-height: 44px; border: none; background: #141833; color: #F5F1E8; border-radius: 12px; font-size: 14px; font-weight: 600">Gửi lời Nối</button>
+<button style="min-height: 44px; border: none; background: #9C5552; color: #FBF3E8; border-radius: 999px; font-size: 14px; font-weight: 600">Gửi lời Nối</button>
 <button style="min-height: 44px; border: none; background: transparent; color: #8A2A1E; font-size: 13px; text-decoration: underline">Báo cáo tài khoản spam / lừa đảo</button>
 </sc-if>
 </div>
@@ -103,26 +113,26 @@ Người khác thấy bạn gói gọn trong một thẻ câu hỏi đại diệ
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 
 <sc-if value="{{ isOwner }}" hint-placeholder-val="{{ true }}">
-<section aria-label="Câu hỏi mới" style="background: #141833; color: #F5F1E8; border-radius: 20px; padding: 22px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<section aria-label="Câu hỏi mới" style="background: #1B325C; color: #F5EDE0; border: 1px solid #3A5785; border-radius: 20px; padding: 22px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
 <div style="flex: 1 1 320px; min-width: 0">
-<div style="font-size: 12px; letter-spacing: 1.5px; color: #E8C46A; font-weight: 600">CÂU HỎI MỚI · CÂU NGẮN · CÒN 22 PHÚT</div>
-<p style="margin: 6px 0 0; font-family: 'Lora', serif; font-size: 19px">Điều gì bạn từng tin chắc, nhưng giờ không còn tin nữa?</p>
+<div style="font-size: 13px; color: #E9C98F; font-weight: 600">Câu hỏi mới · CÂU NGẮN · CÒN 22 PHÚT</div>
+<p style="margin: 6px 0 0; font-family: 'Lora', serif; font-style: italic; font-size: 24px">Điều gì bạn từng tin chắc, nhưng giờ không còn tin nữa?</p>
 </div>
-<button style="min-height: 44px; padding: 0 20px; border: none; background: #E8C46A; color: #141833; border-radius: 12px; font-weight: 700; font-size: 14px">Trả lời ngay</button>
+<button style="min-height: 44px; padding: 0 20px; border: none; background: #9C5552; color: #FBF3E8; border-radius: 999px; font-weight: 600; font-size: 14px">Trả lời ngay</button>
 </section>
 </sc-if>
 
 <!-- Questions -->
-<section aria-labelledby="q-title" style="background: #FFFDF8; border: 1px solid #E2DACA; border-radius: 20px; padding: 24px 28px; display: flex; flex-direction: column; gap: 20px">
+<section aria-labelledby="q-title" style="background: #F5EDE0; color: #14234A; border: none; border-radius: 22px; box-shadow: 0 14px 36px rgba(4,10,30,0.35); padding: 24px 28px; display: flex; flex-direction: column; gap: 20px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px">
-<h2 id="q-title" style="margin: 0; font-size: 20px; font-weight: 700">{{ qHeading }}</h2>
+<h2 id="q-title" style="margin: 0; font-family: 'Lora', serif; font-size: 25px; font-weight: 600">{{ qHeading }}</h2>
 <sc-if value="{{ isOwner }}" hint-placeholder-val="{{ true }}"><span style="font-size: 13px; color: #4A4F6A">Chọn 1 câu để hiện trên hồ sơ</span></sc-if>
 </div>
 <sc-if value="{{ isOwner }}" hint-placeholder-val="{{ true }}">
 <sc-for list="{{ qs }}" as="q" hint-placeholder-count="3">
 <article style="{{ q.itemStyle }}">
 <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 12px"><span style="{{ q.tagStyle }}">{{ q.tag }}</span><span style="color: #5A5F78; flex-grow: 1">{{ q.meta }}</span><button onClick="{{ q.pick }}" aria-pressed="{{ q.picked }}" style="{{ q.pickStyle }}">{{ q.pickLabel }}</button></div>
-<h3 style="margin: 0; font-family: 'Lora', serif; font-size: 19px; font-weight: 600">{{ q.q }}</h3>
+<h3 style="margin: 0; font-family: 'Lora', serif; font-style: italic; font-size: 19px; font-weight: 600">{{ q.q }}</h3>
 <p style="margin: 0; font-family: 'Lora', serif; font-size: 16px; line-height: 1.75; color: #2A2E4A">{{ q.a }}</p>
 </article>
 </sc-for>
@@ -132,7 +142,7 @@ Người khác thấy bạn gói gọn trong một thẻ câu hỏi đại diệ
 <p style="margin: 0; font-size: 13px; color: #4A4F6A">{{ deckHint }}</p>
 <sc-if value="{{ showCard }}" hint-placeholder-val="{{ true }}">
 <div style="position: relative; overflow: hidden; padding: 16px 16px 30px; margin: 0 -16px">
-<div aria-hidden="true" style="position: absolute; left: 44px; right: 44px; top: 40px; bottom: 8px; background: #E9E3D5; border-radius: 18px"></div>
+<div aria-hidden="true" style="position: absolute; left: 44px; right: 44px; top: 40px; bottom: 8px; background: #DCCDB3; border-radius: 18px"></div>
 <div aria-hidden="true" style="position: absolute; left: 30px; right: 30px; top: 28px; bottom: 19px; background: #F1EBDD; border: 1px solid #E2DACA; border-radius: 18px"></div>
 <article onPointerDown="{{ dragStart }}" onPointerMove="{{ dragMove }}" onPointerUp="{{ dragEnd }}" onPointerCancel="{{ dragEnd }}" style="{{ cardStyle }}">
 <span aria-hidden="true" style="{{ stampYes }}">ĐỌC TIẾP</span>
@@ -148,13 +158,13 @@ Người khác thấy bạn gói gọn trong một thẻ câu hỏi đại diệ
 <span style="background: #EEF0FA; color: #2B3A8C; padding: 3px 10px; border-radius: 999px">Nữ · Muốn kết nối: Cả hai</span>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 12px"><span style="{{ cur.tagStyle }}">{{ cur.tag }}</span><span style="color: #5A5F78">{{ cur.meta }}</span></div>
-<h3 style="margin: 0; font-family: 'Lora', serif; font-size: 22px; font-weight: 600; line-height: 1.35">{{ cur.q }}</h3>
+<h3 style="margin: 0; font-family: 'Lora', serif; font-style: italic; font-size: 22px; font-weight: 600; line-height: 1.35">{{ cur.q }}</h3>
 <p style="margin: 0; font-family: 'Lora', serif; font-size: 16px; line-height: 1.75; color: #2A2E4A">{{ cur.a }}</p>
 </article>
 </div>
 <div style="display: flex; justify-content: center; align-items: center; gap: 28px">
 <button onClick="{{ passBtn }}" aria-label="Bỏ qua" style="width: 60px; height: 60px; border-radius: 50%; border: 1px solid #E2DACA; background: #FFFDF8; box-shadow: 0 4px 14px rgba(20,24,51,0.1); display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8A2A1E" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
-<button onClick="{{ yesBtn }}" aria-label="Đọc tiếp bài viết" style="width: 68px; height: 68px; border-radius: 50%; border: none; background: #141833; box-shadow: 0 6px 18px rgba(20,24,51,0.25); display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 28 28" fill="none" stroke="#E8C46A" stroke-width="2.2" aria-hidden="true"><circle cx="8" cy="14" r="4"></circle><circle cx="20" cy="14" r="4"></circle><path d="M12 14h4"></path></svg></button>
+<button onClick="{{ yesBtn }}" aria-label="Đọc tiếp bài viết" style="width: 68px; height: 68px; border-radius: 50%; border: none; background: #9C5552; box-shadow: 0 6px 18px rgba(156,85,82,0.35); display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 28 28" fill="none" stroke="#FBF3E8" stroke-width="2.2" aria-hidden="true"><circle cx="8" cy="14" r="4"></circle><circle cx="20" cy="14" r="4"></circle><path d="M12 14h4"></path></svg></button>
 </div>
 <button style="align-self: center; min-height: 44px; border: none; background: transparent; color: #8A2A1E; font-size: 13px; text-decoration: underline">Báo cáo tài khoản spam / lừa đảo</button>
 </sc-if>
@@ -178,16 +188,16 @@ Người khác thấy bạn gói gọn trong một thẻ câu hỏi đại diệ
 </section>
 
 <!-- Articles -->
-<section aria-labelledby="a-title" style="background: #FFFDF8; border: 1px solid #E2DACA; border-radius: 20px; padding: 24px 28px; display: flex; flex-direction: column; gap: 18px">
+<section aria-labelledby="a-title" style="background: #F5EDE0; color: #14234A; border: none; border-radius: 22px; box-shadow: 0 14px 36px rgba(4,10,30,0.35); padding: 24px 28px; display: flex; flex-direction: column; gap: 18px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px">
-<h2 id="a-title" style="margin: 0; font-size: 20px; font-weight: 700">{{ aHeading }}</h2>
+<h2 id="a-title" style="margin: 0; font-family: 'Lora', serif; font-size: 25px; font-weight: 600">{{ aHeading }}</h2>
 <sc-if value="{{ isOwner }}" hint-placeholder-val="{{ true }}"><span style="font-size: 13px; color: #4A4F6A">Chọn 1 bài để hiện trên hồ sơ</span></sc-if>
 </div>
 <sc-if value="{{ isOwner }}" hint-placeholder-val="{{ true }}">
 <sc-for list="{{ arts }}" as="a" hint-placeholder-count="3">
 <article style="{{ a.itemStyle }}">
 <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 12px"><span style="color: #5A5F78; flex-grow: 1">{{ a.meta }}</span><button onClick="{{ a.pick }}" aria-pressed="{{ a.picked }}" style="{{ a.pickStyle }}">{{ a.pickLabel }}</button></div>
-<h3 style="margin: 0; font-family: 'Lora', serif; font-size: 24px; font-weight: 600; line-height: 1.3">{{ a.title }}</h3>
+<h3 style="margin: 0; font-family: 'Lora', serif; font-style: italic; font-size: 24px; font-weight: 600; line-height: 1.3">{{ a.title }}</h3>
 <p style="margin: 0; max-width: 680px; white-space: pre-line; font-family: 'Lora', serif; font-size: 17px; line-height: 1.8; color: #2A2E4A">{{ a.body }}</p>
 <button onClick="{{ a.toggle }}" aria-expanded="{{ a.open }}" style="align-self: flex-start; min-height: 44px; padding: 0 16px; border: 1px solid #C9BFA9; background: transparent; color: #1B1F3B; border-radius: 12px; font-size: 14px; font-weight: 600">{{ a.toggleLabel }}</button>
 </article>
@@ -196,7 +206,7 @@ Người khác thấy bạn gói gọn trong một thẻ câu hỏi đại diệ
 </sc-if>
 <sc-if value="{{ previewOpen }}" hint-placeholder-val="{{ false }}">
 <div style="font-size: 12px; color: #5A5F78">{{ selA.meta }}</div>
-<h3 style="margin: 0; font-family: 'Lora', serif; font-size: 28px; font-weight: 600; line-height: 1.3">{{ selA.title }}</h3>
+<h3 style="margin: 0; font-family: 'Lora', serif; font-style: italic; font-size: 28px; font-weight: 600; line-height: 1.3">{{ selA.title }}</h3>
 <p style="margin: 0; max-width: 680px; white-space: pre-line; font-family: 'Lora', serif; font-size: 17px; line-height: 1.8; color: #2A2E4A">{{ previewBody }}</p>
 <button onClick="{{ toggleArticle }}" aria-expanded="{{ articleOpen }}" style="align-self: flex-start; min-height: 44px; padding: 0 18px; border: 1px solid #C9BFA9; background: transparent; color: #1B1F3B; border-radius: 12px; font-size: 14px; font-weight: 600">{{ articleLabel }}</button>
 </sc-if>
@@ -213,34 +223,34 @@ Người khác thấy bạn gói gọn trong một thẻ câu hỏi đại diệ
 <!-- Side column -->
 <aside style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 
-<section aria-labelledby="ach-title" style="background: #FFFDF8; border: 1px solid #E2DACA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; justify-content: space-between; align-items: baseline"><h2 id="ach-title" style="margin: 0; font-size: 20px; font-weight: 700">Thành tích</h2><span style="font-size: 13px; color: #4A4F6A">7 / 24</span></div>
+<section aria-labelledby="ach-title" style="background: #1B325C; color: #F5EDE0; border: 1px solid #3A5785; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><h2 id="ach-title" style="margin: 0; font-family: 'Lora', serif; font-size: 25px; font-weight: 600">Thành tích</h2><span style="font-size: 13px; color: #C3CEE6">7 / 24</span></div>
 <ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
 <sc-for list="{{ achievements }}" as="a" hint-placeholder-count="6">
 <li style="{{ a.boxStyle }}">
 <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="{{ a.iconColor }}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ a.icon }}"></path></svg>
 <div style="font-size: 13px; font-weight: 600; line-height: 1.3">{{ a.name }}</div>
-<div style="font-size: 12px; color: #5A5F78; line-height: 1.35">{{ a.desc }}</div>
+<div style="font-size: 12px; color: #C3CEE6; line-height: 1.35">{{ a.desc }}</div>
 </li>
 </sc-for>
 </ul>
-<sc-if value="{{ isOwner }}" hint-placeholder-val="{{ true }}"><a href="#" style="font-size: 13px">Xem tất cả 24 thành tích</a></sc-if>
+<sc-if value="{{ isOwner }}" hint-placeholder-val="{{ true }}"><a href="#" style="font-size: 13px; color: #E9C98F">Xem tất cả 24 thành tích</a></sc-if>
 </section>
 
 <sc-if value="{{ isOwner }}" hint-placeholder-val="{{ true }}">
-<section aria-labelledby="pv-title" style="background: #E9E3D5; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
-<h2 id="pv-title" style="margin: 0; font-size: 16px; font-weight: 700">Xem trước tài khoản</h2>
-<p style="margin: 0; font-size: 13px; color: #4A4F6A">Thẻ của bạn khi người khác lướt qua ở mục Khám phá.</p>
-<div style="background: #141833; color: #F5F1E8; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 10px">
+<section aria-labelledby="pv-title" style="background: #1B325C; color: #F5EDE0; border: 1px solid #3A5785; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 12px">
+<h2 id="pv-title" style="margin: 0; font-family: 'Lora', serif; font-size: 20px; font-weight: 600">Xem trước tài khoản</h2>
+<p style="margin: 0; font-size: 13px; color: #C3CEE6">Thẻ của bạn khi người khác lướt qua ở mục Khám phá.</p>
+<div style="background: #F5EDE0; color: #14234A; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; align-items: center; gap: 10px">
 <svg width="40" height="40" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="58" fill="#252B55"></circle><path d="M34 72 L50 48 L66 58 L84 38" fill="none" stroke="#8C93C4" stroke-width="3"></path><circle cx="50" cy="48" r="7" fill="#E8C46A"></circle><circle cx="84" cy="38" r="6" fill="#E8C46A"></circle></svg>
-<div><div style="font-weight: 600">Mây Chiều</div><div style="font-size: 12px; color: #B9BEDA">Cấp 4 · 126 ngày</div></div>
+<div><div style="font-family: 'Lora', serif; font-size: 18px; font-weight: 600">Mây Chiều</div><div style="font-size: 12px; color: #4A4F6A">Cấp 4 · 126 ngày</div></div>
 </div>
-<div style="font-size: 12px; color: #E8C46A; font-weight: 600">{{ cur.tag }}</div>
+<div style="font-size: 12px; color: #9C5552; font-weight: 600">{{ cur.tag }}</div>
 <p style="margin: 0; font-family: 'Lora', serif; font-size: 15px; line-height: 1.6">{{ cardExcerpt }}</p>
-<div style="font-size: 12px; color: #B9BEDA; display: flex; align-items: center; gap: 6px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B9BEDA" stroke-width="2" aria-hidden="true"><path d="M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4"></path></svg>{{ cardArticle }}</div>
+<div style="font-size: 12px; color: #4A4F6A; display: flex; align-items: center; gap: 6px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#4A4F6A" stroke-width="2" aria-hidden="true"><path d="M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4"></path></svg>{{ cardArticle }}</div>
 </div>
-<button onClick="{{ setPreview }}" style="min-height: 44px; border: 1px solid #1B1F3B; background: #FFFDF8; color: #1B1F3B; border-radius: 12px; font-size: 14px; font-weight: 600">Xem toàn bộ hồ sơ như người khác</button>
+<button onClick="{{ setPreview }}" style="min-height: 44px; border: 1px solid #F5EDE0; background: transparent; color: #F5EDE0; border-radius: 999px; font-size: 14px; font-weight: 600">Xem toàn bộ hồ sơ như người khác</button>
 </section>
 </sc-if>
 
@@ -255,8 +265,8 @@ class Component extends DCLogic {
     const mode = (this.state && this.state.mode) || this.props.startMode || 'owner';
     const open = !!(this.state && this.state.articleOpen);
     const owner = mode === 'owner';
-    const on = 'min-height:44px;padding:0 18px;border:none;border-radius:999px;font-size:14px;font-weight:600;background:#141833;color:#F5F1E8';
-    const off = 'min-height:44px;padding:0 18px;border:none;border-radius:999px;font-size:14px;font-weight:500;background:transparent;color:#33385A';
+    const on = 'min-height:44px;padding:0 18px;border:none;border-radius:999px;font-size:14px;font-weight:600;background:#9C5552;color:#FBF3E8';
+    const off = 'min-height:44px;padding:0 18px;border:none;border-radius:999px;font-size:14px;font-weight:500;background:transparent;color:#DCE3F2';
     const P = {
       pen: 'M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z',
       ear: 'M6 8.5a6 6 0 1 1 12 0c0 6-6 6-6 10a3 3 0 0 1-6 0M9 9a3 3 0 0 1 6 0',
@@ -277,8 +287,8 @@ class Component extends DCLogic {
     const achievements = list.map(([name, desc, icon, got]) => ({
       name, desc: got ? desc : 'Chưa mở · ' + desc,
       icon: got ? P[icon] : P.lock,
-      iconColor: got ? '#9A6F17' : '#8A8FA6',
-      boxStyle: 'display:flex;flex-direction:column;gap:6px;padding:12px;border-radius:14px;' + (got ? 'background:#FBF4E2;border:1px solid #EAD7A6' : 'background:#F5F1E8;border:1px dashed #C9BFA9')
+      iconColor: got ? '#E9C98F' : '#8FA0C2',
+      boxStyle: 'display:flex;flex-direction:column;gap:6px;padding:12px;border-radius:14px;' + (got ? 'background:#24426F;border:1px solid #4F6E9E' : 'background:transparent;border:1px dashed #4F6B98')
     }));
     const st = this.state || {};
     const TAG = {
@@ -287,9 +297,9 @@ class Component extends DCLogic {
       'Mối quan hệ': 'background:#F6E6E1;color:#8A2A1E'
     };
     const words = (t) => t.trim().split(/\s+/).length;
-    const pickOn = 'min-height:36px;padding:0 12px;border:none;border-radius:999px;font-size:12px;font-weight:600;background:#141833;color:#F5F1E8';
+    const pickOn = 'min-height:36px;padding:0 12px;border:none;border-radius:999px;font-size:12px;font-weight:600;background:#9C5552;color:#FBF3E8';
     const pickOff = 'min-height:36px;padding:0 12px;border:1px solid #C9BFA9;border-radius:999px;font-size:12px;font-weight:600;background:transparent;color:#33385A';
-    const box = (on) => 'display:flex;flex-direction:column;gap:8px;padding:18px;border-radius:16px;' + (on ? 'background:#FBF4E2;border:1.5px solid #C8962E' : 'background:transparent;border:1px solid #ECE5D6');
+    const box = (on) => 'display:flex;flex-direction:column;gap:8px;padding:18px;border-radius:16px;' + (on ? 'background:#FBF5EC;border:1.5px solid #9C5552' : 'background:transparent;border:1px solid #DDCFB8');
     const rawQ = [
       ['Triết học', '12/11', 'Nếu được sống lại một ngày bất kỳ, bạn sẽ chọn ngày vui nhất hay ngày bạn muốn sửa sai?', 'Tôi sẽ chọn một ngày rất bình thường. Một buổi sáng nào đó mẹ còn nấu cháo, tôi còn vội đi học và chẳng kịp ngồi ăn. Ngày vui nhất thì tôi đã nhớ đủ rồi, ngày sai lầm thì sửa cũng chẳng chắc đã khác. Còn những ngày bình thường, tôi đã để chúng trôi qua mà không biết rằng chúng sẽ không quay lại.'],
       ['Lập luận', '28/11', 'Im lặng trong một cuộc tranh cãi là trưởng thành hay là trốn tránh?', 'Tùy vào việc sau đó mình có quay lại không. Im lặng để nguội rồi nói tiếp là trưởng thành. Im lặng mãi là bỏ người kia lại một mình.'],
